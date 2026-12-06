@@ -1,0 +1,4 @@
+/home/fox/code/FoxChatServer/StatusServer/build/CMakeFiles/status_server.dir
+/home/fox/code/FoxChatServer/StatusServer/build/CMakeFiles/StatusServer.dir
+/home/fox/code/FoxChatServer/StatusServer/build/CMakeFiles/edit_cache.dir
+/home/fox/code/FoxChatServer/StatusServer/build/CMakeFiles/rebuild_cache.dir

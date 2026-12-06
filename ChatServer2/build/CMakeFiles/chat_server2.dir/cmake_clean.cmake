@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/chat_server2.dir/link.d"
+  "/home/fox/code/FoxChatServer/ChatServer2/lib/libchat_server2.pdb"
+  "/home/fox/code/FoxChatServer/ChatServer2/lib/libchat_server2.so"
+  "CMakeFiles/chat_server2.dir/AsioIOServicePool.cpp.o"
+  "CMakeFiles/chat_server2.dir/AsioIOServicePool.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/CServer.cpp.o"
+  "CMakeFiles/chat_server2.dir/CServer.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/CSession.cpp.o"
+  "CMakeFiles/chat_server2.dir/CSession.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/ChatGrpcClient.cpp.o"
+  "CMakeFiles/chat_server2.dir/ChatGrpcClient.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/ChatServiceImpl.cpp.o"
+  "CMakeFiles/chat_server2.dir/ChatServiceImpl.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/ConfigManager.cpp.o"
+  "CMakeFiles/chat_server2.dir/ConfigManager.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/LogicSystem.cpp.o"
+  "CMakeFiles/chat_server2.dir/LogicSystem.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/MsgNode.cpp.o"
+  "CMakeFiles/chat_server2.dir/MsgNode.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/MysqlDao.cpp.o"
+  "CMakeFiles/chat_server2.dir/MysqlDao.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/MysqlManager.cpp.o"
+  "CMakeFiles/chat_server2.dir/MysqlManager.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/RedisManager.cpp.o"
+  "CMakeFiles/chat_server2.dir/RedisManager.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/ServerManager.cpp.o"
+  "CMakeFiles/chat_server2.dir/ServerManager.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/StatusGrpcClient.cpp.o"
+  "CMakeFiles/chat_server2.dir/StatusGrpcClient.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/UserManager.cpp.o"
+  "CMakeFiles/chat_server2.dir/UserManager.cpp.o.d"
+  "CMakeFiles/chat_server2.dir/message.grpc.pb.cc.o"
+  "CMakeFiles/chat_server2.dir/message.grpc.pb.cc.o.d"
+  "CMakeFiles/chat_server2.dir/message.pb.cc.o"
+  "CMakeFiles/chat_server2.dir/message.pb.cc.o.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/chat_server2.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

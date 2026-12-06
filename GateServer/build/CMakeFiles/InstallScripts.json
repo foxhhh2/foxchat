@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/fox/code/FoxChatServer/GateServer/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/chat_server.dir/link.d"
+  "/home/fox/code/FoxChatServer/ChatServer/lib/libchat_server.pdb"
+  "/home/fox/code/FoxChatServer/ChatServer/lib/libchat_server.so"
+  "CMakeFiles/chat_server.dir/AsioIOServicePool.cpp.o"
+  "CMakeFiles/chat_server.dir/AsioIOServicePool.cpp.o.d"
+  "CMakeFiles/chat_server.dir/CServer.cpp.o"
+  "CMakeFiles/chat_server.dir/CServer.cpp.o.d"
+  "CMakeFiles/chat_server.dir/CSession.cpp.o"
+  "CMakeFiles/chat_server.dir/CSession.cpp.o.d"
+  "CMakeFiles/chat_server.dir/ChatGrpcClient.cpp.o"
+  "CMakeFiles/chat_server.dir/ChatGrpcClient.cpp.o.d"
+  "CMakeFiles/chat_server.dir/ChatServiceImpl.cpp.o"
+  "CMakeFiles/chat_server.dir/ChatServiceImpl.cpp.o.d"
+  "CMakeFiles/chat_server.dir/ConfigManager.cpp.o"
+  "CMakeFiles/chat_server.dir/ConfigManager.cpp.o.d"
+  "CMakeFiles/chat_server.dir/LogicSystem.cpp.o"
+  "CMakeFiles/chat_server.dir/LogicSystem.cpp.o.d"
+  "CMakeFiles/chat_server.dir/MsgNode.cpp.o"
+  "CMakeFiles/chat_server.dir/MsgNode.cpp.o.d"
+  "CMakeFiles/chat_server.dir/MysqlDao.cpp.o"
+  "CMakeFiles/chat_server.dir/MysqlDao.cpp.o.d"
+  "CMakeFiles/chat_server.dir/MysqlManager.cpp.o"
+  "CMakeFiles/chat_server.dir/MysqlManager.cpp.o.d"
+  "CMakeFiles/chat_server.dir/RedisManager.cpp.o"
+  "CMakeFiles/chat_server.dir/RedisManager.cpp.o.d"
+  "CMakeFiles/chat_server.dir/ServerManager.cpp.o"
+  "CMakeFiles/chat_server.dir/ServerManager.cpp.o.d"
+  "CMakeFiles/chat_server.dir/StatusGrpcClient.cpp.o"
+  "CMakeFiles/chat_server.dir/StatusGrpcClient.cpp.o.d"
+  "CMakeFiles/chat_server.dir/UserManager.cpp.o"
+  "CMakeFiles/chat_server.dir/UserManager.cpp.o.d"
+  "CMakeFiles/chat_server.dir/message.grpc.pb.cc.o"
+  "CMakeFiles/chat_server.dir/message.grpc.pb.cc.o.d"
+  "CMakeFiles/chat_server.dir/message.pb.cc.o"
+  "CMakeFiles/chat_server.dir/message.pb.cc.o.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/chat_server.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

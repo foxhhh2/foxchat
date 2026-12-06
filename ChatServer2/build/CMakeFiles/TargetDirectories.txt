@@ -1,0 +1,4 @@
+/home/fox/code/FoxChatServer/ChatServer2/build/CMakeFiles/chat_server2.dir
+/home/fox/code/FoxChatServer/ChatServer2/build/CMakeFiles/ChatServer2.dir
+/home/fox/code/FoxChatServer/ChatServer2/build/CMakeFiles/edit_cache.dir
+/home/fox/code/FoxChatServer/ChatServer2/build/CMakeFiles/rebuild_cache.dir

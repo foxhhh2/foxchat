@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/fox/code/FoxChatServer/StatusServer/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,4 @@
+/home/fox/code/FoxChatServer/GateServer/build/CMakeFiles/gate_server.dir
+/home/fox/code/FoxChatServer/GateServer/build/CMakeFiles/GateServer.dir
+/home/fox/code/FoxChatServer/GateServer/build/CMakeFiles/edit_cache.dir
+/home/fox/code/FoxChatServer/GateServer/build/CMakeFiles/rebuild_cache.dir
